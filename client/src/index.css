@@ -141,6 +141,13 @@ textarea { min-height: 80px; resize: vertical; }
 .table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
 .table th, .table td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--border); }
 .table th { color: var(--muted); font-weight: 600; }
+/* Cards that wrap a full-bleed table/list: clip content to the rounded corners
+   so square table corners don't poke out past the card border. */
+.table-card { padding: 0; overflow: hidden; }
+.table th:first-child, .table td:first-child { padding-left: 16px; }
+.table th:last-child, .table td:last-child { padding-right: 16px; }
+.table tbody tr:last-child td { border-bottom: none; }
+.table-card > ul > li:last-child { border-bottom: none !important; }
 .notif-dot {
   background: var(--danger); color: #fff; border-radius: 999px; font-size: 0.7rem;
   padding: 0 6px; margin-left: 4px; font-weight: 700;

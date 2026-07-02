@@ -40,7 +40,7 @@ export default function Notifications() {
       {!items.length ? (
         <div className="empty">No notifications yet.</div>
       ) : (
-        <div className="card" style={{ padding: 0 }}>
+        <div className="card table-card">
           <ul className="list-clean">
             {items.map((n) => (
               <li

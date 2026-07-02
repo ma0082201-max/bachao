@@ -242,7 +242,7 @@ export default function AdminDashboard() {
       </div>
 
       {tab === 'Reports' && (
-        <div className="card" style={{ padding: 0 }}>
+        <div className="card table-card">
           <table className="table">
             <thead><tr><th>Target</th><th>Reason</th><th>By</th><th>Status</th><th>Actions</th></tr></thead>
             <tbody>
@@ -269,7 +269,7 @@ export default function AdminDashboard() {
       )}
 
       {tab === 'Organizations' && (
-        <div className="card" style={{ padding: 0 }}>
+        <div className="card table-card">
           <table className="table">
             <thead><tr><th>Name</th><th>Owner</th><th>Areas</th><th>Status</th><th>Action</th></tr></thead>
             <tbody>
@@ -293,7 +293,7 @@ export default function AdminDashboard() {
       )}
 
       {tab === 'Volunteers' && (
-        <div className="card" style={{ padding: 0 }}>
+        <div className="card table-card">
           <table className="table">
             <thead><tr><th>Name</th><th>Email</th><th>Rating</th><th>Status</th><th>Action</th></tr></thead>
             <tbody>
@@ -317,7 +317,7 @@ export default function AdminDashboard() {
       )}
 
       {tab === 'Requests' && (
-        <div className="card" style={{ padding: 0 }}>
+        <div className="card table-card">
           <table className="table">
             <thead><tr><th>Need</th><th>District</th><th>By</th><th>Status</th><th>Action</th></tr></thead>
             <tbody>
