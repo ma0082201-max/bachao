@@ -44,20 +44,32 @@ a:hover { text-decoration: underline; }
   position: sticky; top: 0; z-index: 1000;
   box-shadow: var(--shadow);
 }
+/* Full-width header so all links fit on one row on wide screens, and wrap
+   gracefully (with breathing room) on narrow ones. */
 .navbar-inner {
-  max-width: 1180px; margin: 0 auto; padding: 0 16px;
-  display: flex; align-items: center; gap: 6px; height: 58px; flex-wrap: wrap;
+  max-width: 1400px; margin: 0 auto; padding: 8px 20px;
+  display: flex; align-items: center; gap: 4px; min-height: 58px; flex-wrap: wrap;
 }
-.brand { font-weight: 800; font-size: 1.3rem; color: var(--primary); margin-right: 10px; }
+.brand { font-weight: 800; font-size: 1.3rem; color: var(--primary); margin-right: 8px; white-space: nowrap; }
 .brand span { color: var(--danger); }
-.nav-links { display: flex; gap: 2px; flex-wrap: wrap; flex: 1; }
+.nav-links { display: flex; gap: 2px; flex-wrap: wrap; flex: 1 1 auto; }
 .nav-link {
-  padding: 7px 11px; border-radius: 8px; color: var(--text);
-  font-size: 0.9rem; font-weight: 500;
+  padding: 6px 9px; border-radius: 8px; color: var(--text);
+  font-size: 0.875rem; font-weight: 500; white-space: nowrap;
 }
 .nav-link:hover { background: var(--bg); text-decoration: none; }
 .nav-link.active { background: var(--primary); color: #fff; }
-.nav-right { display: flex; align-items: center; gap: 8px; }
+.nav-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.nav-right .nav-user { font-size: 0.85rem; white-space: nowrap; }
+
+/* Tighten spacing further and hide the long user label on small screens. */
+@media (max-width: 860px) {
+  .nav-link { padding: 6px 7px; font-size: 0.82rem; }
+  .nav-right { gap: 6px; }
+}
+@media (max-width: 680px) {
+  .nav-right .nav-user { display: none; }
+}
 
 /* Cards */
 .card {

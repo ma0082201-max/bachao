@@ -72,7 +72,7 @@ export default function Navbar() {
               <NavLink to="/notifications" className="nav-link" title={t('notifications')}>
                 🔔{unread > 0 && <span className="notif-dot">{unread}</span>}
               </NavLink>
-              <span className="muted" style={{ fontSize: '0.85rem' }}>
+              <span className="muted nav-user">
                 {user.name.split(' ')[0]} · {user.role}
               </span>
               <button className="btn btn-ghost btn-sm" onClick={onLogout}>
